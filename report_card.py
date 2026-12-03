@@ -64,7 +64,7 @@ def main():
     students = []
 
     for i in range(num_students):
-        name = input(f"Student {i + 1} name: ").title()
+        name = input(f"Student {i + 1} name: ")
         marks = (
             get_marks("English"),
             get_marks("Maths"),
